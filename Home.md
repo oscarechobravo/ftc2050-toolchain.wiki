@@ -1,4 +1,6 @@
 Welcome to the ftc2050-toolchain wiki!
 
 
-# Folium, for maps!
+# map_plotter
+
+Adapted heavily from Folium github discussions. 
